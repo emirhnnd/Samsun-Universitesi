@@ -110,7 +110,7 @@ export default function Bolumumuz() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 { title: "Bölüm Başkanı", name: "Doç. Dr. Muammer Türkoğlu" },
-                { title: "Bölüm Başkan Yardımcısı", name: "Doç. Dr. Adnan Fatih Kocamaz" },
+                { title: "Bölüm Başkan Yardımcısı", name: "Dr. Öğr. Üyesi Özgür Tonkal" },
                 { title: "Bölüm Sekreteri", name: "Selda Karga" },
               ].map((person, i) => (
                 <Card key={i} className="border-border hover:border-primary/50 transition-colors shadow-sm">
@@ -134,10 +134,14 @@ export default function Bolumumuz() {
                 <div className="divide-y">
                   {[
                     "Doç. Dr. Muammer Türkoğlu (Başkan)",
-                    "Doç. Dr. Adnan Fatih Kocamaz (Üye)",
-                    "Doç. Dr. Hüseyin Kuşetli (Üye)",
-                    "Dr. Öğr. Üyesi Taha Osman Yılmaz (Üye)",
-                    "Dr. Öğr. Üyesi Enes Eryılmaz (Üye)",
+                    "Dr. Öğr. Üyesi Özgür Tonkal (Üye)",
+                    "Prof. Dr. Hüseyin Demir (Üye)",
+                    "Prof. Dr. Zafer Cömert (Üye)",
+                    "Doç. Dr. Abdulkadir Karacı (Üye)",
+                    "Doç. Dr. Selçuk Çakmak (Üye)",
+                    "Dr. Öğr. Üyesi Emel Soylu (Üye)",
+                    "Dr. Öğr. Üyesi Alper Taha Karadeniz (Üye)",
+                    "Dr. Öğr. Üyesi Nurettin Şenyer (Üye)",
                   ].map((member, i) => (
                     <div key={i} className="p-4 flex items-center gap-4 hover:bg-muted/50 transition-colors">
                       <div className="w-2 h-2 rounded-full bg-accent shrink-0"></div>

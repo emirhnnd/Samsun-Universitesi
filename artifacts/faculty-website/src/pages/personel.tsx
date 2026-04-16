@@ -6,13 +6,20 @@ import { Mail, Phone } from "lucide-react";
 
 const academics = [
   { title: "Doç. Dr.", name: "Muammer Türkoğlu", dept: "Yazılım Mühendisliği", role: "Bölüm Başkanı" },
-  { title: "Doç. Dr.", name: "Adnan Fatih Kocamaz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
-  { title: "Doç. Dr.", name: "Hüseyin Kuşetli", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
-  { title: "Dr. Öğr. Üyesi", name: "Taha Osman Yılmaz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
-  { title: "Dr. Öğr. Üyesi", name: "Enes Eryılmaz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
-  { title: "Arş. Gör. Dr.", name: "Büşra Öztürk", dept: "Yazılım Mühendisliği", role: "Araştırma Görevlisi" },
-  { title: "Arş. Gör.", name: "Uğur Fidan", dept: "Yazılım Mühendisliği", role: "Araştırma Görevlisi" },
-  { title: "Arş. Gör.", name: "Zeynep Şahin", dept: "Yazılım Mühendisliği", role: "Araştırma Görevlisi" },
+  { title: "Dr. Öğr. Üyesi", name: "Emel Soylu", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Dr. Öğr. Üyesi", name: "Özgür Tonkal", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Prof. Dr.", name: "Hüseyin Demir", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Prof. Dr.", name: "Zafer Cömert", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Doç. Dr.", name: "Abdulkadir Karacı", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Doç. Dr.", name: "Selçuk Çakmak", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Dr. Öğr. Üyesi", name: "Alper Taha Karadeniz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Dr. Öğr. Üyesi", name: "Nurettin Şenyer", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
+  { title: "Arş. Gör.", name: "Deniz Bora Küçük", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
+  { title: "Arş. Gör.", name: "Ferhat Arat", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
+  { title: "Arş. Gör.", name: "Furkancan Demircan", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
+  { title: "Arş. Gör.", name: "İlker Gür", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
+  { title: "Arş. Gör.", name: "Ömer Durmuş", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
+  { title: "Arş. Gör.", name: "Sarp Çoban", dept: "Yazılım Mühendisliği", role: "Öğretim Elemanı" },
 ];
 
 const admins = [
