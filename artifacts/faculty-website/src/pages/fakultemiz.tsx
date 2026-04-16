@@ -1,0 +1,150 @@
+import PageLayout from "@/components/layout/PageLayout";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Card, CardContent } from "@/components/ui/card";
+import { Building2, Target, Users, BookOpen, Clock, MapPin, Award } from "lucide-react";
+
+export default function Fakultemiz() {
+  return (
+    <PageLayout>
+      <div className="bg-foreground text-white py-16 lg:py-24 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+           <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+             <path d="M0,100 L100,0 L100,100 Z" fill="#00B4D8"/>
+             <path d="M0,50 L50,0 L0,0 Z" fill="#6B21A8"/>
+           </svg>
+        </div>
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl">
+            <h1 className="text-4xl lg:text-6xl font-extrabold mb-6 tracking-tight">Fakültemiz</h1>
+            <p className="text-lg lg:text-xl text-gray-300 font-medium">Samsun Üniversitesi Mühendislik Fakültesi hakkında genel bilgiler, misyon ve vizyonumuz ile yönetim kadromuz.</p>
+          </div>
+        </div>
+      </div>
+
+      <div className="container mx-auto px-4 lg:px-8 py-16">
+        <Tabs defaultValue="genel" className="w-full">
+          <TabsList className="grid w-full max-w-2xl mx-auto grid-cols-3 mb-12 h-auto p-2 bg-muted/50 rounded-2xl">
+            <TabsTrigger value="genel" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-genel">Genel Bilgi</TabsTrigger>
+            <TabsTrigger value="misyon" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-misyon">Misyon & Vizyon</TabsTrigger>
+            <TabsTrigger value="yonetim" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-yonetim">Yönetim</TabsTrigger>
+          </TabsList>
+
+          <TabsContent value="genel" className="space-y-8 animate-in fade-in-50 duration-500">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="space-y-6">
+                <h2 className="text-3xl font-bold text-foreground">Geleceğin Mühendislerini Yetiştiriyoruz</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Samsun Üniversitesi Mühendislik Fakültesi, 2007 yılında kurularak bölgenin ve ülkenin ihtiyaç duyduğu nitelikli mühendisleri yetiştirmek amacıyla eğitim-öğretim faaliyetlerine başlamıştır.
+                </p>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Ballıca Kampüsü'nde yer alan fakültemiz, modern laboratuvarları, güçlü akademik kadrosu ve yenilikçi eğitim anlayışıyla öğrencilerine evrensel standartlarda mühendislik eğitimi sunmaktadır.
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <Card className="bg-primary/5 border-none">
+                  <CardContent className="p-6 text-center space-y-3">
+                    <Clock className="w-10 h-10 text-primary mx-auto" />
+                    <div className="text-3xl font-black text-foreground">2007</div>
+                    <div className="text-sm font-bold text-muted-foreground uppercase tracking-wide">Kuruluş</div>
+                  </CardContent>
+                </Card>
+                <Card className="bg-secondary/5 border-none">
+                  <CardContent className="p-6 text-center space-y-3">
+                    <Building2 className="w-10 h-10 text-secondary mx-auto" />
+                    <div className="text-3xl font-black text-foreground">Ballıca</div>
+                    <div className="text-sm font-bold text-muted-foreground uppercase tracking-wide">Kampüs</div>
+                  </CardContent>
+                </Card>
+                <Card className="bg-accent/5 border-none">
+                  <CardContent className="p-6 text-center space-y-3">
+                    <BookOpen className="w-10 h-10 text-accent mx-auto" />
+                    <div className="text-3xl font-black text-foreground">%100</div>
+                    <div className="text-sm font-bold text-muted-foreground uppercase tracking-wide">İngilizce/Türkçe Eğitim</div>
+                  </CardContent>
+                </Card>
+                <Card className="bg-primary/5 border-none">
+                  <CardContent className="p-6 text-center space-y-3">
+                    <MapPin className="w-10 h-10 text-primary mx-auto" />
+                    <div className="text-3xl font-black text-foreground">Samsun</div>
+                    <div className="text-sm font-bold text-muted-foreground uppercase tracking-wide">Konum</div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </TabsContent>
+
+          <TabsContent value="misyon" className="space-y-8 animate-in fade-in-50 duration-500">
+            <div className="grid md:grid-cols-2 gap-8">
+              <Card className="border-none shadow-lg bg-gradient-to-br from-primary/10 to-transparent">
+                <CardContent className="p-10 space-y-6">
+                  <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-white mb-6">
+                    <Target size={32} />
+                  </div>
+                  <h2 className="text-3xl font-bold text-foreground">Misyonumuz</h2>
+                  <p className="text-xl text-muted-foreground leading-relaxed">
+                    Bilimsel, ahlaki ve evrensel değerlere sahip, analitik düşünebilen, toplumun ve endüstrinin ihtiyaçlarına cevap verebilecek nitelikli ve yenilikçi mühendisler yetiştirmektir.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="border-none shadow-lg bg-gradient-to-br from-secondary/10 to-transparent">
+                <CardContent className="p-10 space-y-6">
+                  <div className="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center text-white mb-6">
+                    <Award size={32} />
+                  </div>
+                  <h2 className="text-3xl font-bold text-foreground">Vizyonumuz</h2>
+                  <p className="text-xl text-muted-foreground leading-relaxed">
+                    Eğitim ve araştırma alanında ulusal ve uluslararası düzeyde tanınan, ürettiği bilgi ve teknoloji ile topluma değer katan öncü ve yenilikçi bir mühendislik fakültesi olmaktır.
+                  </p>
+                </CardContent>
+              </Card>
+            </div>
+          </TabsContent>
+
+          <TabsContent value="yonetim" className="space-y-8 animate-in fade-in-50 duration-500">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {[
+                { title: "Dekan", name: "Prof. Dr. Ahmet Kaya", role: "Yönetim" },
+                { title: "Dekan Yrd.", name: "Doç. Dr. Mehmet Çelik", role: "Yönetim" },
+                { title: "Dekan Yrd.", name: "Dr. Öğr. Üyesi Ayşe Yıldız", role: "Yönetim" },
+                { title: "Fakülte Sekreteri", name: "Ali Demir", role: "İdari" }
+              ].map((person, i) => (
+                <Card key={i} className="border-border hover:border-primary/50 transition-colors shadow-sm">
+                  <CardContent className="p-6 text-center">
+                    <div className="w-20 h-20 mx-auto bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center text-white text-2xl font-bold mb-4 shadow-inner">
+                      {person.name.split(' ').filter(n => !n.includes('.')).map(n => n[0]).join('').substring(0, 2)}
+                    </div>
+                    <div className="text-sm font-bold text-primary mb-1 uppercase tracking-wider">{person.title}</div>
+                    <h3 className="text-lg font-bold text-foreground">{person.name}</h3>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+
+            <div className="mt-16">
+              <h3 className="text-2xl font-bold mb-6 flex items-center gap-3">
+                <Users className="text-secondary" />
+                Fakülte Kurulu Üyeleri
+              </h3>
+              <Card>
+                <div className="divide-y">
+                  {[
+                    "Prof. Dr. Ahmet Kaya (Başkan)",
+                    "Prof. Dr. Müslüm Bozyiğit (Üye)",
+                    "Doç. Dr. Adnan Fatih Kocamaz (Üye)",
+                    "Doç. Dr. Hüseyin Kusetli (Üye)",
+                    "Dr. Öğr. Üyesi Taha Osman Yılmaz (Üye)"
+                  ].map((member, i) => (
+                    <div key={i} className="p-4 flex items-center gap-4 hover:bg-muted/50 transition-colors">
+                      <div className="w-2 h-2 rounded-full bg-accent"></div>
+                      <span className="font-medium text-foreground">{member}</span>
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            </div>
+          </TabsContent>
+        </Tabs>
+      </div>
+    </PageLayout>
+  );
+}
