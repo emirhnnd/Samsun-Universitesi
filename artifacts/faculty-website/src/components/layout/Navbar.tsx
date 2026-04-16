@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Menu, X, GraduationCap, ChevronDown } from "lucide-react";
+import { Menu, X, Code2, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import {
   NavigationMenu,
@@ -15,12 +15,9 @@ import { cn } from "@/lib/utils";
 
 const links = [
   { href: "/", label: "Ana Sayfa" },
-  { href: "/fakultemiz", label: "Fakültemiz" },
-  { href: "/bolumler", label: "Bölümler" },
+  { href: "/bolumumuz", label: "Bölümümüz" },
+  { href: "/egitim", label: "Eğitim" },
   { href: "/personel", label: "Personel" },
-  { href: "/ogrenci", label: "Öğrenci" },
-  { href: "/duyurular", label: "Duyurular" },
-  { href: "/haberler", label: "Haberler" },
   { href: "/iletisim", label: "İletişim" },
 ];
 
@@ -33,11 +30,11 @@ export default function Navbar() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 lg:px-8">
         <Link href="/" className="flex items-center gap-3">
           <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
-            <GraduationCap size={28} />
+            <Code2 size={26} />
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-bold leading-tight tracking-tight text-foreground">Samsun Üniversitesi</span>
-            <span className="text-sm font-medium leading-tight text-secondary">Mühendislik Fakültesi</span>
+            <span className="text-sm font-medium leading-tight text-secondary">Yazılım Mühendisliği Bölümü</span>
           </div>
         </Link>
 
@@ -89,8 +86,8 @@ export default function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={cn(
                     "block py-3 px-4 rounded-lg font-medium text-lg",
-                    location === link.href 
-                      ? "bg-primary/10 text-primary font-semibold" 
+                    location === link.href
+                      ? "bg-primary/10 text-primary font-semibold"
                       : "text-foreground hover:bg-muted"
                   )}
                 >

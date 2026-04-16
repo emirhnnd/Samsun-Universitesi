@@ -4,14 +4,10 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 
-// Import pages
 import Home from "@/pages/home";
-import Fakultemiz from "@/pages/fakultemiz";
-import Bolumler from "@/pages/bolumler";
+import Bolumumuz from "@/pages/fakultemiz";
+import Egitim from "@/pages/bolumler";
 import Personel from "@/pages/personel";
-import Ogrenci from "@/pages/ogrenci";
-import Duyurular from "@/pages/duyurular";
-import Haberler from "@/pages/haberler";
 import Iletisim from "@/pages/iletisim";
 
 const queryClient = new QueryClient();
@@ -20,12 +16,9 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/fakultemiz" component={Fakultemiz} />
-      <Route path="/bolumler" component={Bolumler} />
+      <Route path="/bolumumuz" component={Bolumumuz} />
+      <Route path="/egitim" component={Egitim} />
       <Route path="/personel" component={Personel} />
-      <Route path="/ogrenci" component={Ogrenci} />
-      <Route path="/duyurular" component={Duyurular} />
-      <Route path="/haberler" component={Haberler} />
       <Route path="/iletisim" component={Iletisim} />
       <Route component={NotFound} />
     </Switch>
