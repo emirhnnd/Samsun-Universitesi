@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Menu, X, Code2, ChevronDown } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import {
   NavigationMenu,
@@ -29,9 +29,11 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b bg-white shadow-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 lg:px-8">
         <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
-            <Code2 size={26} />
-          </div>
+          <img
+            src={`${import.meta.env.BASE_URL}samsun-logo.png`}
+            alt="Samsun Üniversitesi"
+            className="h-14 w-14 object-contain"
+          />
           <div className="flex flex-col">
             <span className="text-xl font-bold leading-tight tracking-tight text-foreground">Samsun Üniversitesi</span>
             <span className="text-sm font-medium leading-tight text-secondary">Yazılım Mühendisliği Bölümü</span>
