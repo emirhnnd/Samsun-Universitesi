@@ -109,7 +109,7 @@ export default function Bolumumuz() {
           <TabsContent value="yonetim" className="space-y-8 animate-in fade-in-50 duration-500">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                { title: "Bölüm Başkanı", name: "Prof. Dr. Müslüm Bozyiğit" },
+                { title: "Bölüm Başkanı", name: "Doç. Dr. Muammer Türkoğlu" },
                 { title: "Bölüm Başkan Yardımcısı", name: "Doç. Dr. Adnan Fatih Kocamaz" },
                 { title: "Bölüm Sekreteri", name: "Selda Karga" },
               ].map((person, i) => (
@@ -133,7 +133,7 @@ export default function Bolumumuz() {
               <Card>
                 <div className="divide-y">
                   {[
-                    "Prof. Dr. Müslüm Bozyiğit (Başkan)",
+                    "Doç. Dr. Muammer Türkoğlu (Başkan)",
                     "Doç. Dr. Adnan Fatih Kocamaz (Üye)",
                     "Doç. Dr. Hüseyin Kuşetli (Üye)",
                     "Dr. Öğr. Üyesi Taha Osman Yılmaz (Üye)",

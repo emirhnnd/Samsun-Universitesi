@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Mail, Phone } from "lucide-react";
 
 const academics = [
-  { title: "Prof. Dr.", name: "Müslüm Bozyiğit", dept: "Yazılım Mühendisliği", role: "Bölüm Başkanı" },
+  { title: "Doç. Dr.", name: "Muammer Türkoğlu", dept: "Yazılım Mühendisliği", role: "Bölüm Başkanı" },
   { title: "Doç. Dr.", name: "Adnan Fatih Kocamaz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
   { title: "Doç. Dr.", name: "Hüseyin Kuşetli", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },
   { title: "Dr. Öğr. Üyesi", name: "Taha Osman Yılmaz", dept: "Yazılım Mühendisliği", role: "Öğretim Üyesi" },

@@ -3,6 +3,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
+import ScrollToTop from "@/components/layout/ScrollToTop";
+import PageTransition from "@/components/layout/PageTransition";
 
 import Home from "@/pages/home";
 import Bolumumuz from "@/pages/fakultemiz";
@@ -14,14 +16,19 @@ const queryClient = new QueryClient();
 
 function Router() {
   return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/bolumumuz" component={Bolumumuz} />
-      <Route path="/egitim" component={Egitim} />
-      <Route path="/personel" component={Personel} />
-      <Route path="/iletisim" component={Iletisim} />
-      <Route component={NotFound} />
-    </Switch>
+    <>
+      <ScrollToTop />
+      <PageTransition>
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/bolumumuz" component={Bolumumuz} />
+          <Route path="/egitim" component={Egitim} />
+          <Route path="/personel" component={Personel} />
+          <Route path="/iletisim" component={Iletisim} />
+          <Route component={NotFound} />
+        </Switch>
+      </PageTransition>
+    </>
   );
 }
 
