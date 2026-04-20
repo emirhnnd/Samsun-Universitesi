@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personel - Samsun Üniversitesi Yazılım Mühendisliği</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo-wrapper">
+        <img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.75rem; height: 2.75rem; object-fit: contain;">
+        <div class="logo-text">
+          <span class="logo-title">Samsun Üniversitesi</span>
+          <span class="logo-subtitle">Yazılım Mühendisliği Bölümü</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Ana Sayfa</a>
+        <a href="bolumumuz.html" class="nav-link">Bölümümüz</a>
+        <a href="egitim.html" class="nav-link">Eğitim</a>
+        <a href="personel.html" class="nav-link active">Personel</a>
+        <a href="iletisim.html" class="nav-link">İletişim</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background: linear-gradient(135deg, var(--foreground), #1F2937); color: white; border: none; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; opacity: 0.1; background-image: radial-gradient(var(--primary) 2px, transparent 2px); background-size: 30px 30px;"></div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h1 style="color: white; font-size: 3.5rem;">Personel</h1>
+      <p style="color: #D1D5DB;">Yazılım Mühendisliği Bölümü akademik ve idari personel listesi.</p>
+    </div>
+  </section>
+
+  <!-- Main Content & Tabs -->
+  <section class="content-section" style="padding-top: 3rem;">
+    <div class="container">
+      
+      <div class="tabs-container" style="margin-top: 0;">
+        <!-- Tab Navigation -->
+        <div style="display: flex; justify-content: center; margin-bottom: 3rem;">
+          <div class="tabs-nav" aria-label="Personel Menüsü" style="background: var(--muted); border-radius: var(--radius-lg); padding: 0.5rem; display: inline-flex; gap: 0.5rem; border: none; margin-bottom: 0;">
+            <button class="tab-btn active" data-tab="akademik" style="border-radius: 0.5rem; border: none; font-size: 1.1rem; padding: 0.75rem 2rem;">Akademik Personel</button>
+            <button class="tab-btn" data-tab="idari" style="border-radius: 0.5rem; border: none; font-size: 1.1rem; padding: 0.75rem 2rem;">İdari Personel</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Akademik Personel -->
+        <div id="akademik" class="tab-content active">
+          <div class="personel-grid">
+            
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #2563EB, var(--primary));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--primary), #2563EB); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">MT</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Doç. Dr.</div>
+                <div class="personel-name">Muammer Türkoğlu</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #6B21A8, var(--secondary));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--secondary), #6B21A8); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">ES</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Dr. Öğr. Üyesi</div>
+                <div class="personel-name">Emel Soylu</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #F97316, var(--accent));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--accent), #EA580C); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">ÖT</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Dr. Öğr. Üyesi</div>
+                <div class="personel-name">Özgür Tonkal</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #10B981, #047857);"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, #10B981, #047857); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">HD</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Prof. Dr.</div>
+                <div class="personel-name">Hüseyin Demir</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #F43F5E, #BE123C);"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, #F43F5E, #BE123C); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">ZC</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Prof. Dr.</div>
+                <div class="personel-name">Zafer Cömert</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #06B6D4, #0F766E);"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, #06B6D4, #0F766E); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">AK</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Doç. Dr.</div>
+                <div class="personel-name">Abdulkadir Karacı</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #8B5CF6, #6D28D9);"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, #8B5CF6, #6D28D9); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">SÇ</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Doç. Dr.</div>
+                <div class="personel-name">Selçuk Çakmak</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #F59E0B, #B45309);"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, #F59E0B, #B45309); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">AK</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Dr. Öğr. Üyesi</div>
+                <div class="personel-name">Alper Taha Karadeniz</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #2563EB, var(--primary));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--primary), #2563EB); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">NŞ</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Dr. Öğr. Üyesi</div>
+                <div class="personel-name">Nurettin Şenyer</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #6B21A8, var(--secondary));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--secondary), #6B21A8); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">DB</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Arş. Gör.</div>
+                <div class="personel-name">Deniz Bora Küçük</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #F97316, var(--accent));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--accent), #EA580C); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">FA</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Arş. Gör.</div>
+                <div class="personel-name">Ferhat Arat</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="personel-card">
+               <div class="personel-color-bar" style="background: linear-gradient(90deg, #10B981, #047857);"></div>
+               <div class="personel-pfp" style="background: linear-gradient(135deg, #10B981, #047857); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">FD</div>
+               <div class="personel-info">
+                 <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Arş. Gör.</div>
+                 <div class="personel-name">Furkancan Demircan</div>
+                 <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">Yazılım Mühendisliği</div>
+                 <div class="personel-contact">
+                   <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                   <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                 </div>
+               </div>
+             </div>
+
+          </div>
+        </div>
+
+        <!-- Tab 2: İdari Personel -->
+        <div id="idari" class="tab-content">
+          <div class="personel-grid" style="justify-content: center; max-width: 350px; margin: 0 auto;">
+            <div class="personel-card">
+              <div class="personel-color-bar" style="background: linear-gradient(90deg, #F97316, var(--accent));"></div>
+              <div class="personel-pfp" style="background: linear-gradient(135deg, var(--accent), #EA580C); color: white; border-radius: 50%; font-size: 1.8rem; font-weight: bold; width: 6rem; height: 6rem;">SK</div>
+              <div class="personel-info">
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--muted-foreground); margin-bottom: 0.2rem;">Bölüm Sekreteri</div>
+                <div class="personel-name">Selda Karga</div>
+                <div style="display: inline-block; background-color: var(--muted); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--muted-foreground); margin-bottom: 1rem;">İdari Personel</div>
+                <div class="personel-contact">
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> E-Posta</button>
+                  <button class="p-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dahili</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-wrapper" style="margin-bottom: 1.5rem;">
+            <div style="background-color: white; border-radius: 0.5rem; padding: 0.25rem; display: flex; align-items: center; justify-content: center;"><img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.25rem; height: 2.25rem; object-fit: contain;"></div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: white;">Samsun Üniversitesi</span>
+              <span class="logo-subtitle" style="color: rgba(255,255,255,0.7);">Yazılım Mühendisliği Bölümü</span>
+            </div>
+          </div>
+          <p class="footer-text">
+            Bölümümüz, ulusal ve uluslararası arenada rekabet edebilecek, donanımlı yazılım mühendisleri yetiştirmeyi hedeflemektedir.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <div class="footer-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="bolumumuz.html">Bölümümüz Hakkında</a>
+            <a href="egitim.html">Eğitim Programı</a>
+            <a href="personel.html">Akademik Personel</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Öğrenci</h4>
+          <div class="footer-links">
+            <a href="#">Ders Programı</a>
+            <a href="#">Sınav Takvimi</a>
+            <a href="#">Staj Yönergesi</a>
+            <a href="#">Bitirme Projesi</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <p class="footer-text mb-2"><strong>Adres:</strong> Samsun Üniversitesi Ballıca Kampüsü, Ondokuzmayıs / Samsun</p>
+          <p class="footer-text mb-2"><strong>Telefon:</strong> 0362 313 00 55</p>
+          <p class="footer-text"><strong>E-posta:</strong> yazilim@samsun.edu.tr</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm Hakları Saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil Menü Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('show');
+    });
+
+    // Tab İşlevselliği
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all
+        tabBtns.forEach(b => {
+          b.classList.remove('active');
+          b.style.backgroundColor = 'transparent';
+          b.style.color = 'var(--muted-foreground)';
+          b.style.boxShadow = 'none';
+        });
+        tabContents.forEach(c => c.classList.remove('active'));
+
+        // Add active class to clicked
+        btn.classList.add('active');
+        btn.style.backgroundColor = 'white';
+        btn.style.color = 'var(--primary)';
+        btn.style.boxShadow = 'var(--shadow-sm)';
+        
+        const targetId = btn.getAttribute('data-tab');
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+    // Initialize styling for active tab on load
+    const activeBtn = document.querySelector('.tab-btn.active');
+    if(activeBtn) {
+       activeBtn.style.backgroundColor = 'white';
+       activeBtn.style.color = 'var(--primary)';
+       activeBtn.style.boxShadow = 'var(--shadow-sm)';
+    }
+  </script>
+</body>
+</html>

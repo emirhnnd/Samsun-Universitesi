@@ -15,6 +15,7 @@ export default function PageTransition({ children }: { children: ReactNode }) {
       }, 180);
       return () => clearTimeout(timer);
     }
+    return undefined;
   }, [location, displayLocation]);
 
   return (

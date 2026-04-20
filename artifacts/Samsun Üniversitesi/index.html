@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samsun Üniversitesi - Yazılım Mühendisliği</title>
+  <meta name="description" content="Samsun Üniversitesi Yazılım Mühendisliği Bölümü resmi web sitesi. Geleceği inşa eden yazılım mühendisleri yetiştiriyoruz.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo-wrapper">
+        <!-- Assuming samsun-logo.png exists in the root or public dir, if not fallback to an element -->
+        <img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.75rem; height: 2.75rem; object-fit: contain;">
+        <div class="logo-text">
+          <span class="logo-title">Samsun Üniversitesi</span>
+          <span class="logo-subtitle">Yazılım Mühendisliği Bölümü</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active">Ana Sayfa</a>
+        <a href="bolumumuz.html" class="nav-link">Bölümümüz</a>
+        <a href="egitim.html" class="nav-link">Eğitim</a>
+        <a href="personel.html" class="nav-link">Personel</a>
+        <a href="iletisim.html" class="nav-link">İletişim</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container relative z-10">
+      <div class="hero-content">
+        <div class="hero-badge">Samsun Üniversitesi</div>
+        <h1>
+          Geleceği İnşa Eden <br>
+          <span class="text-gradient">Yazılım Mühendisleri</span> Yetiştiriyoruz
+        </h1>
+        <p>Bilimsel, ahlaki ve evrensel değerlere sahip, yenilikçi ve araştırmacı bir eğitim anlayışıyla yazılım dünyasına yön verin.</p>
+        <div class="hero-actions">
+          <a href="egitim.html" class="btn btn-primary">
+            Eğitim Programı 
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="bolumumuz.html" class="btn btn-outline">Bölümümüz Hakkında</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-value">8</div>
+        <div class="stat-label">Akademik Personel</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">4 Yıl</div>
+        <div class="stat-label">Lisans Programı</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">%30</div>
+        <div class="stat-label">İngilizce Eğitim</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">100%</div>
+        <div class="stat-label">İstihdam Oranı</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="quick-links">
+    <div class="container cards-grid">
+      <a href="egitim.html">
+        <div class="card">
+          <div class="card-icon c-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="card-content">
+            <h3 style="color: var(--primary);">Eğitim</h3>
+            <p>Ders programları ve staj bilgileri</p>
+          </div>
+        </div>
+      </a>
+      
+      <a href="personel.html">
+        <div class="card">
+          <div class="card-icon c-purple">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="card-content">
+            <h3 style="color: var(--secondary);">Personel</h3>
+            <p>Akademik ve idari kadromuz</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="bolumumuz.html">
+        <div class="card">
+          <div class="card-icon c-orange">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div class="card-content">
+            <h3 style="color: var(--accent);">Bölümümüz</h3>
+            <p>Tanıtım, vizyon ve yönetim</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container features-grid">
+      <div>
+        <span class="feature-intro-badge">Yazılım Mühendisliği Bölümü</span>
+        <h2>Teknolojinin Geleceğini Birlikte Şekillendiriyoruz</h2>
+        <p class="text-muted" style="font-size: 1.1rem; margin-bottom: 1.5rem;">Modern yazılım geliştirme süreçlerine hakim, yapay zeka, veri bilimi ve siber güvenlik gibi güncel teknolojilerde yetkin mühendisler yetiştiriyoruz.</p>
+        <p class="text-muted" style="font-size: 1.1rem; margin-bottom: 2rem;">Güçlü akademik kadromuz, güncel müfredatımız ve sektör iş birliklerimizle öğrencilerimize ulusal ve uluslararası arenada rekabetçi bir kariyer için gerekli bilgi ve becerileri kazandırıyoruz.</p>
+        <a href="bolumumuz.html" class="btn btn-primary">Daha Fazla Bilgi <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="features-list">
+        <div class="feature-card">
+          <div class="fc-icon c-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 style="font-size: 1.1rem;">Yazılım Geliştirme</h3>
+          <p class="text-muted" style="font-size: 0.9rem;">Modern diller ve framework'ler ile pratiğe dayalı eğitim</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon c-purple">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 style="font-size: 1.1rem;">Yapay Zeka</h3>
+          <p class="text-muted" style="font-size: 0.9rem;">Makine öğrenmesi ve derin öğrenme alanında ileri eğitim</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon c-orange">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 style="font-size: 1.1rem;">Siber Güvenlik</h3>
+          <p class="text-muted" style="font-size: 0.9rem;">Güvenli sistemler geliştirme ve güvenlik açıkları analizi</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon c-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </div>
+          <h3 style="font-size: 1.1rem;">Veri Bilimi</h3>
+          <p class="text-muted" style="font-size: 0.9rem;">Büyük veri analizi ve görselleştirme teknikleri</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-wrapper" style="margin-bottom: 1.5rem;">
+            <div style="background-color: white; border-radius: 0.5rem; padding: 0.25rem; display: flex; align-items: center; justify-content: center;"><img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.25rem; height: 2.25rem; object-fit: contain;"></div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: white;">Samsun Üniversitesi</span>
+              <span class="logo-subtitle" style="color: rgba(255,255,255,0.7);">Yazılım Mühendisliği Bölümü</span>
+            </div>
+          </div>
+          <p class="footer-text">
+            Bölümümüz, ulusal ve uluslararası arenada rekabet edebilecek, donanımlı yazılım mühendisleri yetiştirmeyi hedeflemektedir.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <div class="footer-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="bolumumuz.html">Bölümümüz Hakkında</a>
+            <a href="egitim.html">Eğitim Programı</a>
+            <a href="personel.html">Akademik Personel</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Öğrenci</h4>
+          <div class="footer-links">
+            <a href="#">Ders Programı</a>
+            <a href="#">Sınav Takvimi</a>
+            <a href="#">Staj Yönergesi</a>
+            <a href="#">Bitirme Projesi</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <p class="footer-text mb-2"><strong>Adres:</strong> Samsun Üniversitesi Ballıca Kampüsü, Ondokuzmayıs / Samsun</p>
+          <p class="footer-text mb-2"><strong>Telefon:</strong> 0362 313 00 55</p>
+          <p class="footer-text"><strong>E-posta:</strong> yazilim@samsun.edu.tr</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm Hakları Saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil Menü Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('show');
+    });
+  </script>
+</body>
+</html>

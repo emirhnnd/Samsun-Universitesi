@@ -1,17 +1,17 @@
 import PageLayout from "@/components/layout/PageLayout";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent } from "@/components/ui/card";
-import { Building2, Target, Users, BookOpen, Clock, MapPin, Award } from "lucide-react";
+import { Building2, Target, Users, BookOpen, Clock, MapPin, Award, Network, Database, Code } from "lucide-react";
 
 export default function Bolumumuz() {
   return (
     <PageLayout>
       <div className="bg-foreground text-white py-16 lg:py-24 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-           <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-             <path d="M0,100 L100,0 L100,100 Z" fill="#00B4D8"/>
-             <path d="M0,50 L50,0 L0,0 Z" fill="#6B21A8"/>
-           </svg>
+          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M0,100 L100,0 L100,100 Z" fill="#00B4D8" />
+            <path d="M0,50 L50,0 L0,0 Z" fill="#6B21A8" />
+          </svg>
         </div>
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl">
@@ -23,10 +23,11 @@ export default function Bolumumuz() {
 
       <div className="container mx-auto px-4 lg:px-8 py-16">
         <Tabs defaultValue="tanitim" className="w-full">
-          <TabsList className="grid w-full max-w-2xl mx-auto grid-cols-3 mb-12 h-auto p-2 bg-muted/50 rounded-2xl">
+          <TabsList className="grid w-full max-w-4xl mx-auto grid-cols-4 mb-12 h-auto p-2 bg-muted/50 rounded-2xl">
             <TabsTrigger value="tanitim" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-tanitim">Tanıtım</TabsTrigger>
             <TabsTrigger value="misyon" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-misyon">Vizyon & Misyon</TabsTrigger>
             <TabsTrigger value="yonetim" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-yonetim">Yönetim</TabsTrigger>
+            <TabsTrigger value="anabilim" className="text-base py-3 rounded-xl data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:shadow-sm font-semibold" data-testid="tab-anabilim">Anabilim Dalları</TabsTrigger>
           </TabsList>
 
           {/* Tanıtım Tab */}
@@ -111,7 +112,7 @@ export default function Bolumumuz() {
               {[
                 { title: "Bölüm Başkanı", name: "Doç. Dr. Muammer Türkoğlu" },
                 { title: "Bölüm Başkan Yardımcısı", name: "Dr. Öğr. Üyesi Özgür Tonkal" },
-                { title: "Bölüm Sekreteri", name: "Selda Karga" },
+                { title: "Bölüm Başkan Yardımcısı", name: "Dr. Öğr. Üyesi Emel Soylu" },
               ].map((person, i) => (
                 <Card key={i} className="border-border hover:border-primary/50 transition-colors shadow-sm">
                   <CardContent className="p-6 text-center">
@@ -150,6 +151,29 @@ export default function Bolumumuz() {
                   ))}
                 </div>
               </Card>
+            </div>
+          </TabsContent>
+
+          {/* Anabilim Dalları Tab */}
+          <TabsContent value="anabilim" className="space-y-8 animate-in fade-in-50 duration-500">
+            <div className="grid grid-cols-1 max-w-2xl mx-auto">
+              {[
+                {
+                  title: "Yazılım Mühendisliği Anabilim Dalı",
+                  desc: "Samsun Üniversitesi Yazılım Mühendisliği Bölümü bünyesindeki eğitim-öğretim ve akademik araştırma faaliyetleri tam kapsamlı olarak bu tek ve temel anabilim dalı çatısı altında profesyonelce yürütülmektedir.",
+                  icon: <Code className="w-8 h-8 text-white" />
+                }
+              ].map((branch, i) => (
+                <Card key={i} className="border-border hover:border-primary/50 transition-colors shadow-sm bg-gradient-to-br hover:shadow-md">
+                  <CardContent className="p-8 text-center">
+                    <div className="w-16 h-16 bg-primary rounded-xl flex items-center justify-center mx-auto mb-6 shadow-sm">
+                      {branch.icon}
+                    </div>
+                    <h3 className="text-2xl font-bold text-foreground mb-4">{branch.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed text-lg">{branch.desc}</p>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </TabsContent>
         </Tabs>

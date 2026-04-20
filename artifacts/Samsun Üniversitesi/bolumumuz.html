@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bölümümüz - Samsun Üniversitesi Yazılım Mühendisliği</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo-wrapper">
+        <img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.75rem; height: 2.75rem; object-fit: contain;">
+        <div class="logo-text">
+          <span class="logo-title">Samsun Üniversitesi</span>
+          <span class="logo-subtitle">Yazılım Mühendisliği Bölümü</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Ana Sayfa</a>
+        <a href="bolumumuz.html" class="nav-link active">Bölümümüz</a>
+        <a href="egitim.html" class="nav-link">Eğitim</a>
+        <a href="personel.html" class="nav-link">Personel</a>
+        <a href="iletisim.html" class="nav-link">İletişim</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background: linear-gradient(135deg, var(--foreground), #1F2937); color: white; border: none; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; opacity: 0.1; background: linear-gradient(135deg, var(--primary), var(--secondary));"></div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h1 style="color: white; font-size: 3.5rem;">Bölümümüz</h1>
+      <p style="color: #D1D5DB;">Yazılım Mühendisliği Bölümü hakkında tanıtım, misyon ve vizyon bilgilerimiz ile yönetim kadromuz.</p>
+    </div>
+  </section>
+
+  <!-- Main Content & Tabs -->
+  <section class="content-section">
+    <div class="container">
+      
+      <div class="tabs-container">
+        <!-- Tab Navigation -->
+        <div class="tabs-nav" aria-label="Bölüm Menüsü" style="background: var(--muted); border-radius: var(--radius-lg); padding: 0.5rem; justify-content: center; gap: 0.5rem; border: none; margin-bottom: 3rem; display: grid; grid-template-columns: repeat(4, 1fr); max-width: 900px; margin-left: auto; margin-right: auto;">
+          <button class="tab-btn active" data-tab="tanitim" style="border-radius: 0.5rem; border: none; text-align: center;">Tanıtım</button>
+          <button class="tab-btn" data-tab="misyon" style="border-radius: 0.5rem; border: none; text-align: center;">Vizyon & Misyon</button>
+          <button class="tab-btn" data-tab="yonetim" style="border-radius: 0.5rem; border: none; text-align: center;">Yönetim</button>
+          <button class="tab-btn" data-tab="anabilim" style="border-radius: 0.5rem; border: none; text-align: center;">Anabilim Dalları</button>
+        </div>
+
+        <!-- Tab 1: Tanıtım -->
+        <div id="tanitim" class="tab-content active">
+          <div class="grid-2">
+            <div class="prose">
+              <h2>Yazılım Mühendisliği Bölümü</h2>
+              <p>Yazılım Mühendisliği Bölümü, Samsun Üniversitesi Mühendislik Fakültesi bünyesinde modern yazılım geliştirme, yapay zeka, veri bilimi ve siber güvenlik alanlarında nitelikli mühendisler yetiştirmeyi amaçlamaktadır.</p>
+              <p>Bölümümüz; güçlü akademik kadrosu, güncel müfredatı ve sektör iş birlikleriyle öğrencilerine ulusal ve uluslararası arenada rekabetçi bir kariyer için gerekli bilgi ve becerileri kazandırmaktadır.</p>
+              <p>Eğitim sürecinde teorik bilginin yanı sıra proje tabanlı çalışmalar, staj uygulamaları ve sektörle ortak projeler ön plana çıkmaktadır. Mezunlarımız yazılım sektörünün önde gelen şirketlerinde başarıyla görev yapmaktadır.</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="sub-card" style="text-align: center; border: none; background: rgba(0, 180, 216, 0.05);">
+                <div style="color: var(--primary); margin-bottom: 1rem; display: flex; justify-content: center;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--foreground);">4 Yıl</div>
+                <div style="font-size: 0.8rem; font-weight: 700; color: var(--muted-foreground); text-transform: uppercase;">Eğitim Süresi</div>
+              </div>
+              <div class="sub-card" style="text-align: center; border: none; background: rgba(107, 33, 168, 0.05);">
+                <div style="color: var(--secondary); margin-bottom: 1rem; display: flex; justify-content: center;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+                </div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--foreground);">Ballıca</div>
+                <div style="font-size: 0.8rem; font-weight: 700; color: var(--muted-foreground); text-transform: uppercase;">Kampüs</div>
+              </div>
+              <div class="sub-card" style="text-align: center; border: none; background: rgba(249, 115, 22, 0.05);">
+                <div style="color: var(--accent); margin-bottom: 1rem; display: flex; justify-content: center;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--foreground);">%30</div>
+                <div style="font-size: 0.8rem; font-weight: 700; color: var(--muted-foreground); text-transform: uppercase;">İngilizce Eğitim</div>
+              </div>
+              <div class="sub-card" style="text-align: center; border: none; background: rgba(0, 180, 216, 0.05);">
+                <div style="color: var(--primary); margin-bottom: 1rem; display: flex; justify-content: center;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--foreground);">Samsun</div>
+                <div style="font-size: 0.8rem; font-weight: 700; color: var(--muted-foreground); text-transform: uppercase;">Konum</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Vizyon & Misyon -->
+        <div id="misyon" class="tab-content">
+          <div class="grid-2">
+            <div class="sub-card" style="border: none; box-shadow: var(--shadow-lg); background: linear-gradient(145deg, rgba(0, 180, 216, 0.1), white); padding: 3rem;">
+              <div style="width: 4rem; height: 4rem; background: var(--primary); border-radius: 1rem; color: white; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </div>
+              <h2 style="font-size: 2rem; margin-bottom: 1rem;">Misyonumuz</h2>
+              <p style="font-size: 1.1rem; color: var(--muted-foreground); line-height: 1.7;">Bilimsel, etik ve evrensel değerlere bağlı; analitik düşünme, problem çözme ve yaratıcılık yetkinliğine sahip yazılım mühendisleri yetiştirmek; endüstri ile iş birliği içinde araştırma-geliştirme faaliyetleri yürütmek ve toplumsal kalkınmaya katkı sağlamaktır.</p>
+            </div>
+            
+            <div class="sub-card" style="border: none; box-shadow: var(--shadow-lg); background: linear-gradient(145deg, rgba(107, 33, 168, 0.1), white); padding: 3rem;">
+              <div style="width: 4rem; height: 4rem; background: var(--secondary); border-radius: 1rem; color: white; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <h2 style="font-size: 2rem; margin-bottom: 1rem;">Vizyonumuz</h2>
+              <p style="font-size: 1.1rem; color: var(--muted-foreground); line-height: 1.7;">Ulusal ve uluslararası düzeyde tanınan, yenilikçi araştırmalarıyla öne çıkan, mezunları sektörde fark yaratan ve yazılım mühendisliği alanında referans gösterilen bir bölüm olmaktır.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Yönetim -->
+        <div id="yonetim" class="tab-content">
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+            <!-- Yonetici Kartı 1 -->
+            <div style="text-align: center; padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: white; box-shadow: var(--shadow-sm);">
+              <div style="width: 5rem; height: 5rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 50%; color: white; font-size: 1.5rem; font-weight: bold; display: flex; justify-content: center; align-items: center; margin: 0 auto 1rem;">MT</div>
+              <div style="color: var(--primary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Bölüm Başkanı</div>
+              <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0;">Doç. Dr. Muammer Türkoğlu</h3>
+            </div>
+            
+            <!-- Yonetici Kartı 2 -->
+            <div style="text-align: center; padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: white; box-shadow: var(--shadow-sm);">
+              <div style="width: 5rem; height: 5rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 50%; color: white; font-size: 1.5rem; font-weight: bold; display: flex; justify-content: center; align-items: center; margin: 0 auto 1rem;">ÖT</div>
+              <div style="color: var(--primary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Bölüm Başkan Yardımcısı</div>
+              <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0;">Dr. Öğr. Üyesi Özgür Tonkal</h3>
+            </div>
+            
+            <!-- Yonetici Kartı 3 -->
+            <div style="text-align: center; padding: 2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: white; box-shadow: var(--shadow-sm);">
+              <div style="width: 5rem; height: 5rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 50%; color: white; font-size: 1.5rem; font-weight: bold; display: flex; justify-content: center; align-items: center; margin: 0 auto 1rem;">ES</div>
+              <div style="color: var(--primary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Bölüm Başkan Yardımcısı</div>
+              <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0;">Dr. Öğr. Üyesi Emel Soylu</h3>
+            </div>
+          </div>
+          
+          <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Bölüm Kurulu Üyeleri
+          </h3>
+          
+          <div style="border: 1px solid var(--border); border-radius: var(--radius-lg); background: white;">
+            <ul style="list-style: none; padding: 0; margin: 0;">
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Doç. Dr. Muammer Türkoğlu (Başkan)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Dr. Öğr. Üyesi Özgür Tonkal (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Prof. Dr. Hüseyin Demir (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Prof. Dr. Zafer Cömert (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Doç. Dr. Abdulkadir Karacı (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Doç. Dr. Selçuk Çakmak (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Dr. Öğr. Üyesi Emel Soylu (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Dr. Öğr. Üyesi Alper Taha Karadeniz (Üye)</span>
+              </li>
+              <li style="padding: 1rem 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></div>
+                <span style="font-weight: 500;">Dr. Öğr. Üyesi Nurettin Şenyer (Üye)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tab 4: Anabilim Dalları -->
+        <div id="anabilim" class="tab-content">
+          <div style="max-width: 800px; margin: 0 auto;">
+            <div style="border: 1px solid var(--border); border-radius: var(--radius-lg); background: white; padding: 4rem 2rem; text-align: center; box-shadow: var(--shadow-sm); transition: transform 0.3s ease;">
+              <div style="width: 4rem; height: 4rem; background: var(--primary); border-radius: 1rem; color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: var(--shadow-sm);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h2 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--foreground);">Yazılım Mühendisliği Anabilim Dalı</h2>
+              <p style="font-size: 1.15rem; color: var(--muted-foreground); line-height: 1.8;">Samsun Üniversitesi Yazılım Mühendisliği Bölümü bünyesindeki eğitim-öğretim ve akademik araştırma faaliyetleri tam kapsamlı olarak bu tek ve temel anabilim dalı çatısı altında profesyonelce yürütülmektedir.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Same as index.html) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-wrapper" style="margin-bottom: 1.5rem;">
+            <div style="background-color: white; border-radius: 0.5rem; padding: 0.25rem; display: flex; align-items: center; justify-content: center;"><img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.25rem; height: 2.25rem; object-fit: contain;"></div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: white;">Samsun Üniversitesi</span>
+              <span class="logo-subtitle" style="color: rgba(255,255,255,0.7);">Yazılım Mühendisliği Bölümü</span>
+            </div>
+          </div>
+          <p class="footer-text">
+            Bölümümüz, ulusal ve uluslararası arenada rekabet edebilecek, donanımlı yazılım mühendisleri yetiştirmeyi hedeflemektedir.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <div class="footer-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="bolumumuz.html">Bölümümüz Hakkında</a>
+            <a href="egitim.html">Eğitim Programı</a>
+            <a href="personel.html">Akademik Personel</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Öğrenci</h4>
+          <div class="footer-links">
+            <a href="#">Ders Programı</a>
+            <a href="#">Sınav Takvimi</a>
+            <a href="#">Staj Yönergesi</a>
+            <a href="#">Bitirme Projesi</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <p class="footer-text mb-2"><strong>Adres:</strong> Samsun Üniversitesi Ballıca Kampüsü, Ondokuzmayıs / Samsun</p>
+          <p class="footer-text mb-2"><strong>Telefon:</strong> 0362 313 00 55</p>
+          <p class="footer-text"><strong>E-posta:</strong> yazilim@samsun.edu.tr</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm Hakları Saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil Menü Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('show');
+    });
+
+    // Tab İşlevselliği
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all
+        tabBtns.forEach(b => {
+          b.classList.remove('active');
+          b.style.backgroundColor = 'transparent';
+          b.style.color = 'var(--muted-foreground)';
+          b.style.boxShadow = 'none';
+        });
+        tabContents.forEach(c => c.classList.remove('active'));
+
+        // Add active class to clicked
+        btn.classList.add('active');
+        btn.style.backgroundColor = 'white';
+        btn.style.color = 'var(--primary)';
+        btn.style.boxShadow = 'var(--shadow-sm)';
+        
+        const targetId = btn.getAttribute('data-tab');
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+    // Initialize styling for active tab on load
+    const activeBtn = document.querySelector('.tab-btn.active');
+    if(activeBtn) {
+       activeBtn.style.backgroundColor = 'white';
+       activeBtn.style.color = 'var(--primary)';
+       activeBtn.style.boxShadow = 'var(--shadow-sm)';
+    }
+  </script>
+</body>
+</html>

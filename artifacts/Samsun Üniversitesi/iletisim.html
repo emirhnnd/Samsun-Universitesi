@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Samsun Üniversitesi Yazılım Mühendisliği</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-info-boxes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    
+    .contact-box {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+    }
+    
+    .cb-icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+    
+    .cb-primary { background: rgba(0, 180, 216, 0.1); color: var(--primary); }
+    .cb-secondary { background: rgba(107, 33, 168, 0.1); color: var(--secondary); }
+    .cb-accent { background: rgba(249, 115, 22, 0.1); color: var(--accent); }
+    
+    .contact-form-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    
+    .form-label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--foreground);
+      margin-bottom: 0.5rem;
+    }
+    
+    .form-control {
+      width: 100%;
+      background: var(--muted);
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--foreground);
+      transition: all 0.2s;
+    }
+    
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: white;
+      box-shadow: 0 0 0 4px rgba(0, 180, 216, 0.1);
+    }
+    
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    
+    @media (max-width: 768px) {
+      .contact-info-boxes { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .contact-form-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo-wrapper">
+        <img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.75rem; height: 2.75rem; object-fit: contain;">
+        <div class="logo-text">
+          <span class="logo-title">Samsun Üniversitesi</span>
+          <span class="logo-subtitle">Yazılım Mühendisliği Bölümü</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Ana Sayfa</a>
+        <a href="bolumumuz.html" class="nav-link">Bölümümüz</a>
+        <a href="egitim.html" class="nav-link">Eğitim</a>
+        <a href="personel.html" class="nav-link">Personel</a>
+        <a href="iletisim.html" class="nav-link active">İletişim</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background: linear-gradient(135deg, var(--foreground), #1F2937); color: white; border: none; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; opacity: 0.1;">
+      <svg style="width: 100%; height: 100%;" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="0" y1="0" x2="100" y2="100" stroke="#00B4D8" stroke-width="2"/>
+        <line x1="0" y1="20" x2="100" y2="120" stroke="#6B21A8" stroke-width="2"/>
+        <line x1="0" y1="40" x2="100" y2="140" stroke="#F97316" stroke-width="2"/>
+        <line x1="0" y1="60" x2="100" y2="160" stroke="#00B4D8" stroke-width="2"/>
+        <line x1="0" y1="80" x2="100" y2="180" stroke="#6B21A8" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h1 style="color: white; font-size: 3.5rem;">İletişim</h1>
+      <p style="color: #D1D5DB;">Yazılım Mühendisliği Bölümü ile iletişime geçin.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="content-section">
+    <div class="container">
+      
+      <div class="grid-2" style="align-items: start;">
+        
+        <!-- Left Side: Info -->
+        <div>
+          <h2 style="font-size: 2rem; margin-bottom: 2rem; color: var(--foreground);">İletişim Bilgileri</h2>
+          
+          <div class="contact-info-boxes" style="margin-bottom: 2rem;">
+            
+            <div class="contact-box">
+              <div class="cb-icon cb-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Adres</h3>
+              <p style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.6; margin: 0;">
+                Samsun Üniversitesi<br>
+                Mühendislik Fakültesi<br>
+                Yazılım Mühendisliği Bölümü<br>
+                Ballıca Kampüsü<br>
+                55420 İlkadım / Samsun
+              </p>
+            </div>
+
+            <div class="contact-box">
+              <div class="cb-icon cb-secondary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">E-Posta</h3>
+              <a href="mailto:yazilimmuh@samsun.edu.tr" style="color: var(--muted-foreground); font-size: 0.9rem; font-weight: 500;">yazilimmuh@samsun.edu.tr</a>
+            </div>
+
+            <div class="contact-box">
+              <div class="cb-icon cb-accent">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Telefon</h3>
+              <p style="color: var(--muted-foreground); font-size: 0.9rem; font-weight: 500; margin: 0;">0 (362) 457 60 00</p>
+            </div>
+
+            <div class="contact-box">
+              <div class="cb-icon cb-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              </div>
+              <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Web Sitesi</h3>
+              <a href="https://yazilimmuhendisligi.samsun.edu.tr" target="_blank" rel="noopener noreferrer" style="color: var(--muted-foreground); font-size: 0.9rem; font-weight: 500;">yazilimmuhendisligi.samsun.edu.tr</a>
+            </div>
+
+          </div>
+
+          <!-- Abstract Map Widget Layout -->
+          <div style="background: var(--muted); height: 300px; border-radius: var(--radius-lg); overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;">
+            <div style="position: absolute; inset: 0; opacity: 0.3; background-image: radial-gradient(circle at 2px 2px, black 1px, transparent 0); background-size: 24px 24px;"></div>
+            <div style="position: relative; z-index: 1; text-align: center;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 0.5rem; opacity: 0.6;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div style="font-weight: 800; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-foreground);">Ballıca Kampüsü</div>
+              <div style="font-size: 0.9rem; color: var(--muted-foreground); margin-top: 0.25rem;">İlkadım / Samsun</div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Right Side: Contact Form -->
+        <div>
+          <div class="contact-form-card">
+            <h2 style="font-size: 1.75rem; margin-bottom: 2rem;">Bize Mesaj Gönderin</h2>
+            <form onsubmit="event.preventDefault(); alert('Mesajınız başarıyla gönderildi (Demo).');">
+              
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="firstName">Adınız</label>
+                  <input type="text" id="firstName" class="form-control" placeholder="Adınız" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastName">Soyadınız</label>
+                  <input type="text" id="lastName" class="form-control" placeholder="Soyadınız" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="email">E-Posta Adresiniz</label>
+                <input type="email" id="email" class="form-control" placeholder="ornek@samsun.edu.tr" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="subject">Konu</label>
+                <input type="text" id="subject" class="form-control" placeholder="Mesajınızın konusu" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="message">Mesajınız</label>
+                <textarea id="message" class="form-control" placeholder="Detaylı mesajınızı buraya yazın..." style="height: 160px; resize: none;" required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem; border-radius: 0.75rem; margin-top: 1rem;">
+                Mesajı Gönder 
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 0.5rem;"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-wrapper" style="margin-bottom: 1.5rem;">
+            <div style="background-color: white; border-radius: 0.5rem; padding: 0.25rem; display: flex; align-items: center; justify-content: center;"><img src="public/samsun-logo.png" alt="Samsun Üniversitesi" style="width: 2.25rem; height: 2.25rem; object-fit: contain;"></div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: white;">Samsun Üniversitesi</span>
+              <span class="logo-subtitle" style="color: rgba(255,255,255,0.7);">Yazılım Mühendisliği Bölümü</span>
+            </div>
+          </div>
+          <p class="footer-text">
+            Bölümümüz, ulusal ve uluslararası arenada rekabet edebilecek, donanımlı yazılım mühendisleri yetiştirmeyi hedeflemektedir.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <div class="footer-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="bolumumuz.html">Bölümümüz Hakkında</a>
+            <a href="egitim.html">Eğitim Programı</a>
+            <a href="personel.html">Akademik Personel</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Öğrenci</h4>
+          <div class="footer-links">
+            <a href="#">Ders Programı</a>
+            <a href="#">Sınav Takvimi</a>
+            <a href="#">Staj Yönergesi</a>
+            <a href="#">Bitirme Projesi</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <p class="footer-text mb-2"><strong>Adres:</strong> Samsun Üniversitesi Ballıca Kampüsü, Ondokuzmayıs / Samsun</p>
+          <p class="footer-text mb-2"><strong>Telefon:</strong> 0362 313 00 55</p>
+          <p class="footer-text"><strong>E-posta:</strong> yazilim@samsun.edu.tr</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm Hakları Saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil Menü Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
